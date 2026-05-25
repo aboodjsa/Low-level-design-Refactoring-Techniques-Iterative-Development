@@ -1,0 +1,16 @@
+{
+  "name": "shopping-cart-refactoring-checkpoint",
+  "version": "1.0.0",
+  "description": "Online Shopping Cart System refactored iteratively using clean code and design patterns",
+  "main": "src/finalCart.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/finalCart.js",
+    "messy": "node src/messyCart.js",
+    "iteration1": "node iterations/iteration1-clean-functions.js",
+    "iteration2": "node iterations/iteration2-modular-cart.js",
+    "iteration3": "node iterations/iteration3-patterns.js"
+  },
+  "author": "Abood Jamal",
+  "license": "ISC"
+}
