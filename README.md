@@ -1,10 +1,10 @@
 # Shopping Cart System — Refactoring Techniques & Iterative Development
 
-This project demonstrates how a messy Shopping Cart System can be improved step by step using refactoring techniques, clean code principles, and design patterns.
+- This project demonstrates how a messy Shopping Cart System can be improved step by step using refactoring techniques, clean code principles, and design patterns.
 
 ## Objective
 
-The goal is to start with a rough version of a shopping cart system and iteratively refactor it into a clean, modular, and maintainable codebase.
+- The goal is to start with a rough version of a shopping cart system and iteratively refactor it into a clean, modular, and maintainable codebase.
 
 The final version applies:
 
@@ -162,11 +162,3 @@ Used to create complex product objects step by step.
 - Reduced duplication
 - Modular code
 - Easier testing and maintenance
-
----
-
-## Author
-
-Abood Jamal
-
-Low Level Design — Refactoring Techniques & Iterative Development Checkpoint
